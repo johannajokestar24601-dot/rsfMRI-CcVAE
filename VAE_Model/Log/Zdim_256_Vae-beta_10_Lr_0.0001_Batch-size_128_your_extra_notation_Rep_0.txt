@@ -1,0 +1,1 @@
+Epoch:0 Average validation loss: 4.39492125Epoch:1 Average training loss: 2.43659855 Average reconstruction loss: 2.39257405Epoch:1 Average validation loss: 2.06107932Epoch:2 Average training loss: 2.07284044 Average reconstruction loss: 2.06022141Epoch:2 Average validation loss: 2.03345586
